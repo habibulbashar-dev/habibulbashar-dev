@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Md Habibul Bashar
 
-<!--
-**panda6999/panda6999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in Computer and Information Engineering at IIUM, Malaysia. I work on machine learning and natural language processing.
 
-Here are some ideas to get you started:
+- **Published:** [Apricity](https://doi.org/10.58244/ijanmc.263666), an AI-powered mental health companion. I built the emotion recognition module with DeBERTa-v3 (F1-score 0.83).
+- **Under review:** JPNet, a deep learning model that detects and classifies jute pests.
+- **Community:** co-founder of [Otaku Bangla](https://www.otakubangla.com), a Bengali anime and manga website.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**I work with:** Python, TensorFlow, Keras, PyTorch, Hugging Face Transformers, Scikit-learn, Pandas, React, Node.js, MongoDB, SQL
+
+**Open to:** Research Assistant, IT and software development roles in Malaysia
+
+[Portfolio](https://mdhabibulbashar.netlify.app) | [LinkedIn](https://www.linkedin.com/in/habibulbashar25/) | [Email](mailto:habibulbashar412@gmail.com)
