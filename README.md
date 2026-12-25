@@ -3,7 +3,6 @@
 MSc student in Computer and Information Engineering at IIUM, Malaysia. I work on machine learning and natural language processing.
 
 - **Published:** [Apricity](https://doi.org/10.58244/ijanmc.263666), an AI-powered mental health companion. I built the emotion recognition module with DeBERTa-v3 (F1-score 0.83).
-- **Under review:** JPNet, a deep learning model that detects and classifies jute pests.
 - **Community:** co-founder of [Otaku Bangla](https://www.otakubangla.com), a Bengali anime and manga website.
 
 **I work with:** Python, TensorFlow, Keras, PyTorch, Hugging Face Transformers, Scikit-learn, Pandas, React, Node.js, MongoDB, SQL
