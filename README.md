@@ -2,7 +2,7 @@
 
 MSc student in Computer and Information Engineering at IIUM, Malaysia. I work on machine learning and natural language processing.
 
-- **Published:** [Apricity](https://doi.org/10.58244/ijanmc.263666), an AI-powered mental health companion. I built the emotion recognition module with DeBERTa-v3 (F1-score 0.83).
+- **Published:** [Apricity](https://www.mospbs.com/journal/ijanmc/3355.html), an AI-powered mental health companion. I built the emotion recognition module with DeBERTa-v3 (F1-score 0.83).
 - **Projects you can try:**
   - [Haater Lekha](https://habibulbashar-dev.github.io/haater-lekha/) reads handwritten letters in seven languages and shows how it decided.
   - [Monpura](https://habibulbashar-dev.github.io/monpura/) finds emotions in Bangla text.
